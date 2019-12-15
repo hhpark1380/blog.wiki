@@ -31,26 +31,35 @@ Questions about a specific Movie or TV Show:
 
     - Did you like how the plot ended? Why or why not?
     
-    > At the end of this movie, Leon detonated a bomb and blew himself up with villain Norman, which means that one of the main characters died in the movie. Someone said it's a sad ending because the main character Leon didn't survive and if he survived, they could be happier than the original story. However, for me, it was a perfect ending because I don't think they could be happier if Leon survived. Leon, the main character of the movie, was a killer who killed people for money. And Matilda is a girl who is still young and needed more care from adults. However, Leon could take care of himself but not of Matilda. In the movie, he kept showing us that he is awkward in taking care of Matilda. Even he could take care of Matilda, she would become a killer following him, which is not really good ending. And she also might be in danger by Norman because she is the only survivor of the tragedy made by Norman. However, by the death of Leon and Norman, Matilda became perfectly safer and she also got the chance to be normal again. That's why I think the ending is perfect. How do you think if the ending was different?
+    > At the end of this movie, Leon detonated a bomb and blew himself up with villain Norman, which means that one of the main characters died in the movie. Someone said it's a sad ending because the main character Leon didn't survive and if he survived, they could be happier than the original story. However, for me, it was a perfect ending because I don't think they could be happier if Leon survived. Leon, the main character of the movie, was a killer who killed people for money. And Matilda is a girl who is still young and needed more care from adults. However, Leon could take care of himself but not of Matilda. In the movie, he kept showing us that he is awkward in taking care of Matilda. Even he could take care of Matilda, she would become a killer following him, which is not a really good ending. And she also might be in danger by Norman because she is the only survivor of the tragedy made by Norman. However, by the death of Leon and Norman, Matilda became perfectly safe and she also got a chance to be normal again. That's why I think the ending is perfect. How do you think if the ending was different?
 
 * Who are the main characters in the movie/TV show?
 
-    - Tell me about some of the characters that you liked/disliked. Why do you feel this way?\
-    > f
+    - Tell me about some of the characters that you liked/disliked. Why do you feel this way?
+
+    > The character I liked is Leon who is the main character of the movie. His job is a killer which means that he kills people for money. However, in the movie, he is innocent and has a warm heart. Even though he was a killer, he has a belief that he doesn't kill women and children and he didn't smoke, drink, drug. Of course, I'm not saying that it's right to kill people. But when he came to the U.S. he was a murderer, and he didn't have any chance to get a job. And he met Tony who gives requests to kill people. I think that's why Leon became a killer. If he met other people who could give him a chance to get other jobs, he would get the job. I mean, he was just unlucky that the environment around him led him to be a killer. There is a plant that Leon always carrying and he thinks it as his other-self. It shows his mind that he cannot settle down anywhere. He needed someone to settle down and he finally finds out by dying to save Matilda.
+
     - Was there any character development? Was there any conflict?
-    > u
+
+    > Yes. Especially Matilda. When her family was alive, she was treated as a bundle so there was no one that she can settle down. Only her little brother was her family to Matilda. However, after Norman killed all of her family, she was lost in the world. And she met Leon. She lost her house to go back so Leon took care of her. While Leon was taking care of her, Matilda kept asking him to teach to be a killer. And so on, she felt relief when she was with Leon, so she confused her mind that she loves Leon. However, in my opinion, it was close to family love because Leon was the first person who was being her guardian. At last, after Leon died, she came back to school and she put the plant that Leon always took care, and said "I think we'll be okay here, Leon" which means that she will find somewhere to settle down.
+
     - Do you think this character is a moral character? What kind of character is he/she?
-    > c
+
+    > Actually, I think there is no one who is moral in general. Leon was a killer, Matilda didn't go to school, and especially Norman was a complete immoral character. However, in person, Leon was moral who didn't betray his belief that he doesn't kill women and children. Actually he is kind of innocent that he just knows to kill people for money. 
+
 * Was there a message in the movie/TV show?
 
     - What lesson can you learn from the movie/TV show?
+
     > k
+
     - Did you agree with or disagree with the message/lesson of the movie?
+
     > y
 
 * What else can you tell me about this movie/TV show that you liked/disliked? (acting, music, CGI, directing, quality, etc.)
 
-    > o
+    > I want to talk about acting. All of the actors' acting was so great. Leon's acting the awkwardness when he was with Matilda emphasized that he was innocent. And Matilda, Natalie Portman, when Norman was killing her family and she found out that, she just walked to Leon's house and begged him to be in. And it made me nervous too. I still can't believe that she was just 13 when she acted Matilda. And Norman Stansfield, Gary Oldman who is one of the best actors in the world, his acting was just insane. He acted in a frenzy of madness. I think even Joker can't follow his madness.
 
 * What ranking would you give this movie/TV show? Do you recommend it for others to see? Why or why not?
 
