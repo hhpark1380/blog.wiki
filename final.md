@@ -31,7 +31,32 @@ Questions about a specific Movie or TV Show:
 
     - Did you like how the plot ended? Why or why not?
     
-    > At the end of this movie, Leon detonated a bomb and blew himself up with villain Norman, which means that one of the main characters died in the movie. Someone said it's a sad ending because the main character Leon didn't survive and if he survived, they could be happier than the original story. However, for me, it was a perfect ending because I don't think they could be happier if Leon survived. Leon, the main character of the movie, was a killer who killed people for money. And Matilda is a girl who is still young and needed more care from adults.
+    > At the end of this movie, Leon detonated a bomb and blew himself up with villain Norman, which means that one of the main characters died in the movie. Someone said it's a sad ending because the main character Leon didn't survive and if he survived, they could be happier than the original story. However, for me, it was a perfect ending because I don't think they could be happier if Leon survived. Leon, the main character of the movie, was a killer who killed people for money. And Matilda is a girl who is still young and needed more care from adults. However, Leon could take care of himself but not of Matilda. In the movie, he kept showing us that he is awkward in taking care of Matilda. Even he could take care of Matilda, she would become a killer following him, which is not really good ending. And she also might be in danger by Norman because she is the only survivor of the tragedy made by Norman. However, by the death of Leon and Norman, Matilda became perfectly safer and she also got the chance to be normal again. That's why I think the ending is perfect. How do you think if the ending was different?
+
+* Who are the main characters in the movie/TV show?
+
+    - Tell me about some of the characters that you liked/disliked. Why do you feel this way?\
+    > f
+    - Was there any character development? Was there any conflict?
+    > u
+    - Do you think this character is a moral character? What kind of character is he/she?
+    > c
+* Was there a message in the movie/TV show?
+
+    - What lesson can you learn from the movie/TV show?
+    > k
+    - Did you agree with or disagree with the message/lesson of the movie?
+    > y
+
+* What else can you tell me about this movie/TV show that you liked/disliked? (acting, music, CGI, directing, quality, etc.)
+
+    > o
+
+* What ranking would you give this movie/TV show? Do you recommend it for others to see? Why or why not?
+
+    > u
+
+
 
 **Tips:**  
 
